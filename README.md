@@ -26,4 +26,6 @@ A dash means the listed workflow has no dedicated download in that format. For a
 
 ## Database documentation
 
-[Design decisions and relationships](database/database.md) · [Table diagram](database/database-connections.png) · [DBML file](database/database.dbml)
+![Student Tracker database diagram showing the relationships between all 12 tables](database/database-connections.png)
+
+[Design decisions and relationships](database/database.md) · [View full-size diagram](database/database-connections.png) · [DBML file](database/database.dbml)

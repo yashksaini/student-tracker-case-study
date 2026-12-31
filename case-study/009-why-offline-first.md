@@ -1,5 +1,7 @@
 # 009 · Why does Student Tracker work offline?
 
+[Case study overview](../README.md)
+
 Meera opens Grade 7A at the start of period 2. The classroom Wi-Fi drops just as she finishes taking attendance. Should she wait for a connection, write the register again on paper or move on to the lesson?
 
 **The design goal is for Meera to save the register and start teaching.** Student Tracker is a web application. The architectural decision concerns where a save happens and whether it needs a network connection.
@@ -14,7 +16,7 @@ Meera uses her phone for attendance because she can move around the classroom. A
 
 **Back up on the device you just used. Restore on the device you’re about to use.** Meera chooses when to transfer records through her own Google Drive. She needs a connection for the transfer and can work offline between transfers.
 
-![Four steps to move attendance to a laptop and bring updated marks back to the phone](google-drive-handoff.svg)
+![Four steps to move attendance to a laptop and bring updated marks back to the phone](../assets/google-drive-handoff.svg)
 
 On the phone, open **Manage → Backup & Restore → Sign in with Google** and choose your backup account. On the laptop, connect the same Google account before the first restore. Check the email address on both devices. Signing in alone does not transfer records.
 
@@ -70,4 +72,4 @@ That monthly review shaped my decision to build a **progressive web app (PWA)**.
 
 The timing also makes a manual transfer practical. Teachers can back up their phone to Google Drive before the monthly review, restore on the laptop and bring any edits back to the phone afterward.
 
-[Database design](database/database.md) · [How the app helps a teacher](010-how-the-app-helps-teachers.md) · [All case studies](README.md)
+[Database design](../database/database.md) · [How the app helps a teacher](010-how-the-app-helps-teachers.md) · [All case studies](../README.md)

@@ -1,5 +1,7 @@
 # 006 · Student-specific parent–teacher meeting notes
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 Meera and Asha's parent agree on a short practice plan. At the next parent–teacher meeting (PTM), Meera needs to remember the agreement, who was responsible and when they planned to check progress. A dated student comment keeps that decision with the relevant class history.
 
 ## What a teacher can do

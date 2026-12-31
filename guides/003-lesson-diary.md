@@ -1,5 +1,7 @@
 # 003 · Your teaching diary
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 At the end of the week, Meera remembers teaching fractions to both sections. Grade 7A reached exercise 4. Grade 7B still needs another example. The diary helps her answer two questions before the next class. What did we cover, and where should I resume?
 
 ## What a teacher can do

@@ -1,5 +1,7 @@
 # 008 · Class-based analytics
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 Meera sees several incomplete fractions exercises. Should she revisit the topic with Grade 7A or arrange a smaller practice group? Class Analytics helps her see how widespread the issue is. Individual records help her decide what to do next.
 
 Here, “class” means the group Meera teaches. Her attendance figures cover the periods she recorded, and the class average covers the tests she entered for that group.

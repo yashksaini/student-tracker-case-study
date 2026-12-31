@@ -1,12 +1,14 @@
 # 001 · Academic years, classes and enrollments
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 **Case study · Student Tracker · IndexedDB schema v3**
 
 A teacher opens Grade 7A in April. The class has the same name as last year's Grade 7A, but most of the students are different. Last year's students have moved up, changed sections or left school. The teacher needs a fresh attendance register and still needs to explain last year's marks at a parent meeting.
 
 The design turns that problem into three questions. **Which school year is this? Which group am I teaching? Who belongs to that group?** Each question has its own page. A fourth page, Students, keeps a reusable profile for each person.
 
-This case study follows an illustrative school year. It describes the current implementation, the trade-offs behind it and proposed improvements. The [database reference](database/database.md) covers the complete schema and indexes.
+This case study follows an illustrative school year. It describes the current implementation, the trade-offs behind it and proposed improvements. The [database reference](../database/database.md) covers the complete schema and indexes.
 
 ## 1. From an empty database to the first register
 
@@ -45,7 +47,7 @@ erDiagram
     enrollments ||--o{ studentComments : receives
 ```
 
-This diagram follows the enrollment path. The [full diagram](database/database-connections.png) also shows class-level records such as lessons, tests and work items.
+This diagram follows the enrollment path. The [full diagram](../database/database-connections.png) also shows class-level records such as lessons, tests and work items.
 
 Putting a single `classId` and `rollNo` on Asha's profile would make today's roster easy to read. Promotion would overwrite the previous assignment. Copying her profile every April would preserve each roster but split her history and require repeated corrections to personal details. A separate enrollment costs an extra lookup and gives every membership a stable ID.
 
@@ -116,3 +118,5 @@ These proposals build on the existing IDs. They are future work.
 | 5 | Produce a multi-year student report | Follow student ID through enrollments, classes and years. Include inactive memberships and group results by year so a transfer never removes earlier work from the report. |
 
 The most useful test for any extension is to return to Meera's April register. Can she prepare Grade 8B, find Asha once, and still explain a Grade 7A absence without changing last year's records?
+
+Next · [Attendance tracking](002-attendance-tracking.md)

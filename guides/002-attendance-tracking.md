@@ -1,5 +1,7 @@
 # 002 · Attendance tracking
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 Meera teaches Grade 7A twice on 12 August. Asha misses period 2 and arrives for period 5. A single mark for the day would lose half the story. Student Tracker records each student's status separately for each date and period.
 
 Each mark describes one of Meera’s teaching periods. Asha’s absence from maths in period 2 says nothing about her attendance in other subjects that day.

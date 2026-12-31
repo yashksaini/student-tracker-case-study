@@ -1,10 +1,12 @@
 # 010 · How does Student Tracker help an individual teacher?
 
+[Case study overview](../README.md)
+
 On Friday, Meera has ten minutes to prepare for a parent meeting and decide what to teach Grade 7A on Monday. Asha scored 14 out of 20 on a fractions quiz. Should Meera give Asha extra practice, revisit the topic with everyone or first ask what happened?
 
 **The same classroom records help Meera make two decisions.** She can reconstruct one student's week and check whether a similar pattern appears across the class.
 
-![One teacher uses attendance, lessons, work and tests to plan individual support and review class performance](teacher-flow.svg)
+![One teacher uses attendance, lessons, work and tests to plan individual support and review class performance](../assets/teacher-flow.svg)
 
 The following example illustrates a teaching workflow. The figures are fictional, and the suggested actions are Meera's judgment.
 
@@ -25,7 +27,7 @@ The design starts with records she already keeps. Each lesson belongs to a class
 
 Meera opens **Analytics → Grade 7A → Asha → Lesson**. The app matches the lesson and attendance by date and period. Meera then compares the related exercise and quiz by title and date. The app has no direct link from a lesson to a specific test question.
 
-Her opening question becomes *“Can you show me how you chose a common denominator on question 3?”* Asha's answer can reveal whether she needs a worked example, more practice or help with a different step. Meera records the agreed action and review date in a [PTM note](006-ptm-notes.md).
+Her opening question becomes *“Can you show me how you chose a common denominator on question 3?”* Asha's answer can reveal whether she needs a worked example, more practice or help with a different step. Meera records the agreed action and review date in a [PTM note](../guides/006-ptm-notes.md).
 
 ## Decision 2 · What should I teach on Monday?
 
@@ -67,4 +69,4 @@ A useful evaluation would ask a teacher to complete the same tasks with their ex
 
 These are proposed evaluation criteria. No time savings or improvements in student outcomes have been measured here.
 
-[Connected classroom records](005-connected-classroom-records.md) · [Class analytics calculations](008-class-analytics.md) · [Why offline first](009-why-offline-first.md) · [All case studies](README.md)
+[Connected classroom records](../guides/005-connected-classroom-records.md) · [Class analytics calculations](../guides/008-class-analytics.md) · [Why offline first](009-why-offline-first.md) · [All case studies](../README.md)

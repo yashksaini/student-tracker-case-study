@@ -1,5 +1,7 @@
 # 007 · Student-wise analytics
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 Before a parent meeting, Meera wants to reconstruct Asha's August experience in Grade 7A. The individual analytics page brings five views together under one enrollment. It lets Meera compare the register, diary and outcomes without combining records from another school year.
 
 For Meera, this is a review of Asha’s progress in her maths class. It covers the lessons, marks and observations Meera recorded herself.

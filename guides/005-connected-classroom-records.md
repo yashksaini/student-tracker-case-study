@@ -1,5 +1,7 @@
 # 005 · How lessons, attendance, homework and test results connect
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 Asha scored 14 out of 20 on a fractions quiz. Before arranging extra practice, Meera wants to know which explanation Asha heard and which exercises she attempted. The answer comes from comparing four records for Grade 7A.
 
 ## Follow one topic across a week
@@ -44,6 +46,6 @@ These are separate reports. For a family meeting, use the individual reports and
 
 Independent records let a teacher take attendance without writing a lesson first, assign work covering several lessons and give a cumulative test. A future topic or unit link could connect several lessons to several assignments and assessments. It should remain optional so teachers can still record a substitute period or an unplanned quiz.
 
-Related · [Database diagram](database/database-connections.png) · [Attendance](002-attendance-tracking.md) · [Lesson diary](003-lesson-diary.md) · [Work and tests](004-homework-and-tests.md)
+Related · [Database diagram](../database/database-connections.png) · [Attendance](002-attendance-tracking.md) · [Lesson diary](003-lesson-diary.md) · [Work and tests](004-homework-and-tests.md)
 
 Next · [Student-specific PTM notes](006-ptm-notes.md)

@@ -1,31 +1,54 @@
-# Student Tracker · Teacher guides and design case studies
+# Student Tracker
 
-Student Tracker is a personal record book for an individual teacher. Add the groups you teach and the students you work with. If you teach maths to 7A and 7B, those two groups are enough. Your diary, attendance, assignments, marks and meeting notes reflect your own teaching.
+**An offline-first record book for individual teachers** · Product design and data architecture case study
 
-![How attendance, lessons, work and tests inform student support and class review](teacher-flow.svg)
+[Teacher walkthrough](case-study/010-how-the-app-helps-teachers.md) · [Offline design](case-study/009-why-offline-first.md) · [Database](database/database.md) · [Teacher guides and exports](guides/README.md)
 
-Start with [your class setup](001-years-classes-enrollments.md) for a new class. For an existing class, choose the task below. Each guide explains the teacher workflow, why the records are organized that way and which improvements are still proposals.
+## What does 14 out of 20 tell a teacher?
 
-| Guide | Teacher task or shortcut | PDF | CSV |
-| --- | --- | --- | --- |
-| [001 · Years, classes and enrollments](001-years-classes-enrollments.md) | Reuse student profiles and enroll several students together. | — | — |
-| [002 · Attendance](002-attendance-tracking.md) | Mark multiple periods together or copy a saved register to another period that day. | One register | Monthly grid |
-| [003 · Lesson diary](003-lesson-diary.md) | Search the teaching timeline across classes. | Filtered diary | — |
-| [004 · Homework and tests](004-homework-and-tests.md) | Tap to update submissions or enter marks for a whole class. | Assignment submissions or test results | One test's results |
-| [005 · Connected classroom records](005-connected-classroom-records.md) | Compare a missed lesson with practice and assessment results. | Separate reports | Separate exports |
-| [006 · PTM notes](006-ptm-notes.md) | Reuse labels and filter one student's meeting history. | Filtered comments | — |
-| [007 · Student analytics](007-student-analytics.md) | Review a student's attendance, lessons, work, tests and comments. | One per tab | — |
-| [008 · Class analytics](008-class-analytics.md) | Compare the roster over a selected date range. | Attendance, work, tests and comments | — |
+Meera has ten minutes before a parent meeting. Asha scored 14/20 on a fractions quiz. Should Meera suggest more practice, walk through a missed step with Asha, or revisit the topic with all of Grade 7A?
 
-A dash means the listed workflow has no dedicated download in that format. For a family meeting, check the student, dates and visibility, then read the downloaded file before sharing. Class reports can include other students and private comments.
+The clues sit in different places. The register shows when Asha was absent. The lesson diary says what Meera taught that period. A notebook check shows how far Asha got on her own. Student Tracker brings those records together so Meera can trace one student's week and compare it with the class.
 
-## Product design case studies
+![How a teacher uses attendance, lessons, homework and tests to plan individual support and review the class](assets/teacher-flow.svg)
 
-- [009 · Why does Student Tracker work offline?](009-why-offline-first.md) shows how to [move records between a phone and laptop](google-drive-handoff.svg) using your own Google Drive account.
-- [010 · How does Student Tracker help an individual teacher?](010-how-the-app-helps-teachers.md) follows one teacher preparing for a parent meeting and planning the next lesson.
+## From a quiz score to a teaching decision
 
-## Database documentation
+**For the parent meeting**, Meera finds that Asha missed the explanation in period 2, attended practice in period 5 and left Exercise 4 incomplete. She opens the quiz and asks Asha how she chose a common denominator on question 3. The records suggest a question. Asha's explanation can help identify the difficulty.
 
-![Student Tracker database diagram showing the relationships between all 12 tables](database/database-connections.png)
+**For Monday's lesson**, Meera sees that 24 of 30 students completed the exercise and the class averaged 72% on the quiz. She checks the papers for a shared mistake before choosing between a class demonstration and a smaller practice group.
 
-[Design decisions and relationships](database/database.md) · [View full-size diagram](database/database-connections.png) · [DBML file](database/database.dbml)
+[Follow Meera's full walkthrough](case-study/010-how-the-app-helps-teachers.md). The classroom figures are fictional and illustrate the workflow. This repository documents the design and its trade-offs. It contains no application source code or measured learning outcomes.
+
+## Three decisions behind the design
+
+| Design question | Decision | What the teacher needs to know |
+| --- | --- | --- |
+| How can a student change classes without losing history? | [Keep a permanent student profile and create an enrollment for each class](guides/001-years-classes-enrollments.md). | A new roll number belongs to the new enrollment. Previous marks stay with the original class. |
+| How can a teacher tell which lesson a student missed? | [Match the class diary to attendance by date and period](guides/005-connected-classroom-records.md). | When a class meets twice in a day, recording the period distinguishes the explanation from the practice session. |
+| What happens when classroom Wi-Fi drops? | [Save locally in IndexedDB through Dexie](case-study/009-why-offline-first.md). | Work can continue offline. Switching devices requires a deliberate backup and restore through Google Drive. |
+
+### Moving between phone and laptop
+
+Meera takes attendance on her phone and enters results on her laptop. A restore replaces local records. To avoid losing edits, she backs up the device she just used and restores that copy on the next device before making changes.
+
+![Google Drive backup and restore sequence from phone to laptop and back](assets/google-drive-handoff.svg)
+
+## Explore the records
+
+| Stage | Guides |
+| --- | --- |
+| Set up the year | [Classes and enrollments](guides/001-years-classes-enrollments.md) |
+| Record a lesson | [Attendance](guides/002-attendance-tracking.md) · [Lesson diary](guides/003-lesson-diary.md) · [Homework and tests](guides/004-homework-and-tests.md) |
+| Prepare a meeting | [Connected records](guides/005-connected-classroom-records.md) · [Parent–teacher meeting notes](guides/006-ptm-notes.md) |
+| Plan the next lesson | [Student analytics](guides/007-student-analytics.md) · [Class analytics](guides/008-class-analytics.md) |
+
+For report formats and privacy checks before sharing, see the [PDF and CSV export guide](guides/README.md).
+
+## Database design
+
+The 12-table schema separates what the teacher taught from what each student did. A lesson belongs to the class. Attendance, submissions, marks and meeting notes connect to individual enrollments.
+
+[Read the schema rationale](database/database.md) · [Open the full diagram](database/database-connections.png) · [View the DBML source](database/database.dbml)
+
+![Student Tracker database relationships across 12 tables](database/database-connections.png)

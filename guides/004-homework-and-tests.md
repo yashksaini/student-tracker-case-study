@@ -1,5 +1,7 @@
 # 004 · Homework and test management
 
+[Case study overview](../README.md) · [Teacher guides](README.md)
+
 After a lesson on fractions, Meera sets practice for 14 August and gives a 20-mark quiz on 16 August. Asha submits part of the practice and scores 14. The two records answer different questions. Did Asha finish the practice? How did she perform on the assessment?
 
 Meera enters only the work she assigns and the tests she gives. Her results show progress on those assessments, even when Asha takes other subjects with other teachers.

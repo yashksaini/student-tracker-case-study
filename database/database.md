@@ -1,10 +1,12 @@
 # Student Tracker database
 
+[Case study overview](../README.md)
+
 Student Tracker stores an individual teacher’s records locally in IndexedDB through Dexie. Each class represents a group that teacher works with. The teacher can start with a single group and build a personal teaching history across years. The central design decision is to give each student a permanent identity and each class membership its own **enrollment**. This keeps a student's history attached to the class and academic year in which it happened.
 
 ![Student Tracker tables and their relationships](database-connections.png)
 
-[DBML diagram file](database.dbml) · [Academic years, classes and enrollments](../001-years-classes-enrollments.md)
+[DBML diagram file](database.dbml) · [Academic years, classes and enrollments](../guides/001-years-classes-enrollments.md)
 
 ## Why use an enrollment ID?
 

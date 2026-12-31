@@ -1,0 +1,252 @@
+// Student Tracker database v3 • Dexie / IndexedDB
+// References describe application lookups. Dates and timestamps are stored as strings.
+// The many-to-many link represents the optional templateIds array on studentComments.
+
+Table students {
+  id varchar [pk]
+  name varchar [not null]
+  dob varchar
+  gender varchar
+  notes varchar
+  srNumber varchar
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+  isDeleted tinyint [not null, note: '0 | 1']
+
+  indexes {
+    name
+    isDeleted
+    createdAt
+    updatedAt
+  }
+}
+
+Table academicYears {
+  id varchar [pk]
+  name varchar [not null]
+  startDate varchar [not null]
+  endDate varchar [not null]
+  isLocked tinyint [not null, note: '0 | 1']
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    isLocked
+    startDate
+    endDate
+    createdAt
+    updatedAt
+  }
+}
+
+Table classes {
+  id varchar [pk]
+  yearId varchar [not null]
+  name varchar [not null]
+  section varchar
+  isDeleted tinyint [not null, note: '0 | 1']
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    yearId
+    name
+    isDeleted
+    createdAt
+    updatedAt
+  }
+}
+
+Table enrollments {
+  id varchar [pk]
+  studentId varchar [not null]
+  classId varchar [not null]
+  rollNo varchar
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+  isActive tinyint [not null, note: '0 | 1']
+
+  indexes {
+    studentId
+    classId
+    rollNo
+    createdAt
+    updatedAt
+    isActive
+    (studentId, classId)
+  }
+}
+
+Table attendance {
+  id varchar [pk]
+  enrollmentId varchar [not null]
+  classId varchar [not null]
+  date varchar [not null]
+  status varchar [not null, note: '"present" | "absent" | "leave" | "other"']
+  note varchar
+  period varchar [not null]
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    enrollmentId
+    classId
+    date
+    period
+    status
+    createdAt
+    updatedAt
+    (classId, date)
+    (classId, date, period)
+    (enrollmentId, date)
+    (enrollmentId, date, period) [unique]
+  }
+}
+
+Table commentTemplates {
+  id varchar [pk]
+  label varchar [not null]
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+  isArchived tinyint [not null, note: '0 | 1']
+
+  indexes {
+    label
+    isArchived
+    createdAt
+    updatedAt
+  }
+}
+
+Table studentComments {
+  id varchar [pk]
+  enrollmentId varchar [not null]
+  templateIds varchar[] [note: 'Array of commentTemplates.id values']
+  description varchar
+  date varchar [not null]
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+  isPrivate tinyint [not null, note: '0 | 1']
+
+  indexes {
+    enrollmentId
+    date
+    createdAt
+    updatedAt
+    isPrivate
+    (enrollmentId, date)
+  }
+}
+
+Table tests {
+  id varchar [pk]
+  classId varchar [not null]
+  name varchar [not null]
+  description varchar
+  maxMarks decimal [not null]
+  date varchar [not null]
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    classId
+    date
+    createdAt
+    updatedAt
+    (classId, date)
+  }
+}
+
+Table testResults {
+  id varchar [pk]
+  testId varchar [not null]
+  enrollmentId varchar [not null]
+  marksObtained decimal [not null, note: 'number | ""']
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    testId
+    enrollmentId
+    createdAt
+    updatedAt
+    (enrollmentId, testId)
+  }
+}
+
+Table workItems {
+  id varchar [pk]
+  classId varchar [not null]
+  type varchar [not null, note: '"classwork" | "homework"']
+  title varchar [not null]
+  description varchar
+  date varchar [not null]
+  points decimal [note: 'number | ""']
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    classId
+    type
+    date
+    createdAt
+    updatedAt
+    (classId, date)
+  }
+}
+
+Table studentWorkStatus {
+  id varchar [pk]
+  workItemId varchar [not null]
+  enrollmentId varchar [not null]
+  status varchar [not null, note: '"completed" | "incomplete" | "not-submitted"']
+  points decimal [note: 'number | ""']
+  remark varchar
+  completedDate varchar [not null]
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    workItemId
+    enrollmentId
+    status
+    completedDate
+    createdAt
+    updatedAt
+    (enrollmentId, workItemId)
+  }
+}
+
+Table classLessons {
+  id varchar [pk]
+  classId varchar [not null]
+  topic varchar [not null]
+  period varchar
+  taughtOn varchar [not null]
+  createdAt varchar [not null]
+  updatedAt varchar [not null]
+
+  indexes {
+    classId
+    topic
+    createdAt
+    updatedAt
+    taughtOn
+    (classId, taughtOn)
+  }
+}
+
+Ref: academicYears.id < classes.yearId
+Ref: students.id < enrollments.studentId
+Ref: classes.id < enrollments.classId
+Ref: enrollments.id < attendance.enrollmentId
+Ref: classes.id < attendance.classId
+Ref: enrollments.id < studentComments.enrollmentId
+Ref: commentTemplates.id <> studentComments.templateIds
+Ref: classes.id < tests.classId
+Ref: tests.id < testResults.testId
+Ref: enrollments.id < testResults.enrollmentId
+Ref: classes.id < workItems.classId
+Ref: workItems.id < studentWorkStatus.workItemId
+Ref: enrollments.id < studentWorkStatus.enrollmentId
+Ref: classes.id < classLessons.classId

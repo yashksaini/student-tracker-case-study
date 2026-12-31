@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 980" width="1700" height="980" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">How a teacher uses classroom records</title>
+<desc id="desc">A teacher records attendance, lessons, work and tests. Student analytics matches attendance to lessons by date and period. The teacher compares work and marks to plan support. Class analytics summarizes attendance, tests and work for a chosen date range.</desc>
+<rect width="1700" height="980" fill="white"/>
+<text x="58" y="63" font-size="29" font-weight="700" fill="#224cd3" text-anchor="start">STUDENT TRACKER</text>
+<text x="56" y="139" font-size="65" font-weight="700" fill="#09183b" text-anchor="start">What can I learn from my classroom records?</text>
+<text x="60" y="189" font-size="26" font-weight="400" fill="#455573" text-anchor="start">A maths teacher’s example   /   Grade 7A   /   12–16 August</text>
+<rect x="56" y="241" width="478" height="673" rx="32" fill="#f1f0ff" stroke="#37348d" stroke-width="4"/>
+<circle cx="95" cy="278" r="10" fill="#ff6378"/>
+<circle cx="126" cy="278" r="10" fill="#ffbc30"/>
+<circle cx="157" cy="278" r="10" fill="#26b987"/>
+<text x="88" y="347" font-size="38" font-weight="700" fill="#09183b" text-anchor="start">What I record</text>
+<rect x="79" y="379" width="432" height="111" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<rect x="96" y="400" width="69" height="69" rx="17" fill="#e6efff" stroke="none" stroke-width="2"/>
+<g transform="translate(106 410)">
+<path d="M4 7H44V45H4Z M4 17H44 M14 2V11 M34 2V11 M15 30L22 37L35 24" stroke="#224cd3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="182" y="426" font-size="26" font-weight="700" fill="#09183b" text-anchor="start">Attendance</text>
+<text x="182" y="460" font-size="21" font-weight="400" fill="#455573" text-anchor="start">Who was present?</text>
+<rect x="79" y="508" width="432" height="111" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<rect x="96" y="529" width="69" height="69" rx="17" fill="#eeebff" stroke="none" stroke-width="2"/>
+<g transform="translate(106 539)">
+<path d="M24 12Q14 4 2 8V40Q14 36 24 44Q34 36 46 40V8Q34 4 24 12V44 M9 19L17 21 M31 21L39 19" stroke="#37348d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="182" y="555" font-size="26" font-weight="700" fill="#09183b" text-anchor="start">Lesson diary</text>
+<text x="182" y="589" font-size="21" font-weight="400" fill="#455573" text-anchor="start">What did I teach?</text>
+<rect x="79" y="637" width="432" height="111" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<rect x="96" y="658" width="69" height="69" rx="17" fill="#d9f8eb" stroke="none" stroke-width="2"/>
+<g transform="translate(106 668)">
+<path d="M14 7H5V45H43V7H34 M15 3H33V12H15Z M13 24L16 27L21 20 M27 24H35 M13 36H20 M27 36H35" stroke="#007453" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="182" y="684" font-size="26" font-weight="700" fill="#09183b" text-anchor="start">Homework &amp; classwork</text>
+<text x="182" y="718" font-size="21" font-weight="400" fill="#455573" text-anchor="start">Who finished the task?</text>
+<rect x="79" y="766" width="432" height="111" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<rect x="96" y="787" width="69" height="69" rx="17" fill="#ffece4" stroke="none" stroke-width="2"/>
+<g transform="translate(106 797)">
+<path d="M6 3H32L43 14V45H6Z M32 3V14H43 M14 15H22 M14 24H23 M16 37L21 41L34 28" stroke="#b33c21" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="182" y="813" font-size="26" font-weight="700" fill="#09183b" text-anchor="start">Tests</text>
+<text x="182" y="847" font-size="21" font-weight="400" fill="#455573" text-anchor="start">What did each student score?</text>
+<path d="M536 577H599V401H658 M644 387L658 401L644 415" stroke="#37348d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M599 577V756H658 M644 742L658 756L644 770" stroke="#007453" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="599" cy="577" r="9" fill="#37348d"/>
+<rect x="677" y="241" width="968" height="317" rx="32" fill="#eff4ff" stroke="#224cd3" stroke-width="3"/>
+<circle cx="731" cy="295" r="26" fill="#224cd3"/>
+<text x="731" y="304" font-size="26" font-weight="700" fill="white" text-anchor="middle">1</text>
+<text x="777" y="307" font-size="37" font-weight="700" fill="#09183b" text-anchor="start">Decide how to help one student</text>
+<rect x="677" y="597" width="968" height="317" rx="32" fill="#edfbf5" stroke="#007453" stroke-width="3"/>
+<circle cx="731" cy="651" r="26" fill="#007453"/>
+<text x="731" y="660" font-size="26" font-weight="700" fill="white" text-anchor="middle">2</text>
+<text x="777" y="663" font-size="37" font-weight="700" fill="#09183b" text-anchor="start">See class performance at a glance</text>
+<text x="715" y="354" font-size="23" font-weight="700" fill="#224cd3" text-anchor="start">Student Analytics   /   Asha, roll 12</text>
+<rect x="715" y="376" width="385" height="96" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<text x="734" y="409" font-size="20" font-weight="700" fill="#455573" text-anchor="start">12 Aug · Period 2</text>
+<text x="734" y="447" font-size="25" font-weight="700" fill="#09183b" text-anchor="start">Absent for fractions</text>
+<rect x="1114" y="376" width="260" height="96" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<text x="1133" y="409" font-size="20" font-weight="700" fill="#455573" text-anchor="start">14 Aug · Homework</text>
+<text x="1133" y="447" font-size="25" font-weight="700" fill="#09183b" text-anchor="start">Incomplete</text>
+<rect x="1388" y="376" width="219" height="96" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<text x="1407" y="409" font-size="20" font-weight="700" fill="#455573" text-anchor="start">16 Aug · Quiz</text>
+<text x="1407" y="447" font-size="25" font-weight="700" fill="#09183b" text-anchor="start">14 / 20</text>
+<path d="M719 513H748 M737 502L748 513L737 524" stroke="#224cd3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="766" y="521" font-size="24" font-weight="700" fill="#224cd3" text-anchor="start">My next step</text>
+<text x="935" y="521" font-size="24" font-weight="400" fill="#09183b" text-anchor="start">Review fractions with Asha, then retry the exercise.</text>
+<text x="715" y="710" font-size="23" font-weight="700" fill="#007453" text-anchor="start">My reading of Class Analytics   /   30 students, 5 periods</text>
+<rect x="715" y="733" width="288" height="147" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<text x="735" y="786" font-size="39" font-weight="700" fill="#09183b" text-anchor="start">27 of 30</text>
+<text x="735" y="823" font-size="21" font-weight="400" fill="#455573" text-anchor="start">Present in all 5 periods</text>
+<rect x="735" y="845" width="246" height="12" rx="6" fill="#d9eee7" stroke="none" stroke-width="2"/>
+<rect x="735" y="845" width="221" height="12" rx="6" fill="#007453" stroke="none" stroke-width="2"/>
+<rect x="1017" y="733" width="288" height="147" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<text x="1037" y="786" font-size="39" font-weight="700" fill="#09183b" text-anchor="start">24 of 30</text>
+<text x="1037" y="823" font-size="21" font-weight="400" fill="#455573" text-anchor="start">Finished the homework</text>
+<rect x="1037" y="845" width="246" height="12" rx="6" fill="#d9eee7" stroke="none" stroke-width="2"/>
+<rect x="1037" y="845" width="197" height="12" rx="6" fill="#007453" stroke="none" stroke-width="2"/>
+<rect x="1319" y="733" width="288" height="147" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<text x="1339" y="786" font-size="39" font-weight="700" fill="#09183b" text-anchor="start">72%</text>
+<text x="1339" y="823" font-size="21" font-weight="400" fill="#455573" text-anchor="start">Class test average</text>
+<rect x="1339" y="845" width="246" height="12" rx="6" fill="#d9eee7" stroke="none" stroke-width="2"/>
+<rect x="1339" y="845" width="177" height="12" rx="6" fill="#007453" stroke="none" stroke-width="2"/>
+<text x="58" y="956" font-size="21" font-weight="400" fill="#455573" text-anchor="start">The app matches lessons to attendance by date and period. I compare the work and test results and decide what to do next.</text>
+</svg>

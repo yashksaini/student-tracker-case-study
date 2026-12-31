@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="780" viewBox="0 0 1500 780" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#09183b">
+<title id="title">Take attendance on your phone and enter marks on your laptop</title>
+<desc id="desc">Back up your phone to your Google Drive. Restore on the laptop using the same account. Enter marks and back up the laptop. Restore on the phone before making more changes.</desc>
+<rect width="1500" height="780" fill="white"/>
+<g text-anchor="start" font-weight="bold">
+<text x="48" y="57" font-size="24" fill="#224cd3">STUDENT TRACKER   /   BACKUP &amp; RESTORE</text>
+<text x="46" y="124" font-size="46">Take attendance on your phone. Enter marks on your laptop.</text>
+<text x="49" y="175" font-size="27" font-weight="400" fill="#455573">Connect the same Google account on both devices. Edit on one device at a time.</text>
+</g>
+<g stroke-width="3">
+<rect x="48" y="229" width="290" height="370" rx="28" fill="#eff4ff" stroke="#224cd3"/>
+<rect x="607" y="229" width="286" height="370" rx="28" fill="#f1f0ff" stroke="#37348d"/>
+<rect x="1162" y="229" width="290" height="370" rx="28" fill="#edfbf5" stroke="#007453"/>
+</g>
+<g stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#224cd3" fill="white">
+<rect x="149" y="270" width="88" height="144" rx="15"/>
+<path d="M183 284H203M182 399H204M170 342l15 15 30-34"/>
+</g>
+<path d="M704 389a38 38 0 0 1-3-76 53 53 0 0 1 103 13 32 32 0 0 1-3 63Z" fill="white" stroke="#37348d"/>
+<path d="M738 369v-43m-15 15 15-15 15 15m17 0v42m-15-15 15 15 15-15" fill="none" stroke="#37348d"/>
+<g stroke="#007453" fill="white">
+<rect x="1224" y="293" width="166" height="100" rx="9"/>
+<path d="M1224 393h166l18 15h-202Z"/>
+</g>
+<path d="M343 355H596m-18-16 18 16-18 16M898 355h253m-18-16 18 16-18 16" stroke="#224cd3" fill="none"/>
+<path d="M1157 533H904m18-16-18 16 18 16M602 533H349m18-16-18 16 18 16" stroke="#007453" fill="none"/>
+</g>
+<g font-weight="bold" font-size="32">
+<text x="1307" y="355" fill="#007453">14 / 20</text>
+<text x="193" y="471">Phone</text><text x="750" y="471">Google Drive</text><text x="1307" y="471">Laptop</text>
+</g>
+<g font-size="23" fill="#455573">
+<text x="193" y="519">Record attendance.</text><text x="193" y="552">Check marks on return.</text>
+<text x="750" y="519">Your account holds</text><text x="750" y="552">one current backup.</text>
+<text x="1307" y="519">Check attendance.</text><text x="1307" y="552">Add or edit marks.</text>
+</g>
+<g fill="#224cd3"><circle cx="472" cy="261" r="23"/><circle cx="1028" cy="261" r="23"/></g>
+<g fill="#007453"><circle cx="1028" cy="441" r="23"/><circle cx="472" cy="441" r="23"/></g>
+<g font-size="24" font-weight="bold">
+<g fill="white"><text x="472" y="269">1</text><text x="1028" y="269">2</text><text x="1028" y="449">3</text><text x="472" y="449">4</text></g>
+<text x="472" y="322">Back up now</text><text x="1028" y="322">Restore from Drive</text>
+<text x="1028" y="501">Back up now</text><text x="472" y="501">Restore from Drive</text>
+</g>
+<rect x="48" y="641" width="1404" height="108" rx="19" fill="#f2f5fa"/>
+<text x="750" y="684" font-size="26" font-weight="bold">Confirm each action and wait for success before switching devices.</text>
+<text x="750" y="722" font-size="23">A backup replaces the Drive copy. A full restore replaces the records on the receiving device.</text>
+</svg>
